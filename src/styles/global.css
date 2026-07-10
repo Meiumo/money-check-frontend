@@ -1,0 +1,158 @@
+/*
+ * Design tokens from README handoff.
+ * Kept in one place so a future theme (dark) can override the :root block.
+ */
+:root {
+  /* surfaces */
+  --bg: #fbf9f6;
+  --surface: #fafaf8;
+  --surface-inset: #fbf9f6;
+  --surface-muted: #f4f1ec;
+  --line: #f0ede8;
+  --line-strong: #e4dfd7;
+
+  /* text */
+  --text: #292520;
+  --text-2: #6b655c;
+  --text-3: #a8a196;
+  --text-4: #b7b0a5;
+
+  /* brand + semantic */
+  --amber: #e8a33d;
+  --amber-dark: #d99a3d;
+  --amber-deep: #8a6a2e;
+  --green: #6b9b7c;
+  --green-dark: #58836a;
+  --red: #d66b5c;
+  --red-dark: #c0574a;
+  --purple: #c9a8d4;
+  --purple-dark: #7a5a86;
+  --blue: #8fb8c9;
+  --blue-dark: #3f6b7c;
+
+  /* category swatches */
+  --cat-food: #f2c57c;
+  --cat-transport: #a8c4a2;
+  --cat-cafe: #c9a8d4;
+  --cat-fun: #8fb8c9;
+  --cat-health: #d4a8a8;
+  --cat-home: #b8a88f;
+  --cat-subs: #a2b8a8;
+
+  /* radii */
+  --r-card: 24px;
+  --r-card-sm: 20px;
+  --r-card-xs: 16px;
+  --r-input: 12px;
+  --r-input-lg: 14px;
+  --r-icon: 10px;
+  --r-pill: 999px;
+
+  /* shadows */
+  --sh-card: 0 1px 3px rgba(41, 37, 32, 0.04);
+  --sh-drop: 0 12px 32px rgba(41, 37, 32, 0.14);
+  --sh-amber: 0 2px 8px rgba(232, 163, 61, 0.3);
+
+  /* fonts */
+  --f-serif: 'Playfair Display', serif;
+  --f-sans: Inter, system-ui, sans-serif;
+  --f-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  /* Reserve the vertical scrollbar's gutter at all times so switching between a
+   * short screen (no scroll) and a tall one (scroll) does not change viewport
+   * width and shove the centred content sideways. This is the main cause of the
+   * few-pixel horizontal jump during screen transitions. */
+  scrollbar-gutter: stable;
+  overflow-y: scroll;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--f-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  position: relative;
+  background: var(--bg);
+}
+
+button {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: var(--r-pill);
+  border: 3px solid var(--bg);
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+@keyframes glowdot {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes notifPop {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* shared primitives */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: var(--sh-card);
+}
+
+.label-caps {
+  font: 600 11.5px var(--f-sans);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.mono {
+  font-family: var(--f-mono);
+}
+
+.serif {
+  font-family: var(--f-serif);
+}

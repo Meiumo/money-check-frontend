@@ -1,0 +1,41 @@
+.group {
+  position: relative;
+  display: flex;
+}
+
+/*
+ * Buttons keep their padding / border-radius / font from itemClassName, but the
+ * group forcibly strips their background and border (higher specificity via the
+ * compound selector) so the sliding pill underneath is never hidden. The active
+ * look is drawn entirely by the pill.
+ */
+.group .item {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border-color: transparent;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/*
+ * Single sliding pill: above the group background, below the labels. Position
+ * and size come from Motion, driven by the active button's offset box.
+ */
+.indicator {
+  position: absolute;
+  z-index: 0;
+  box-sizing: border-box;
+  pointer-events: none;
+}
+
+.label {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

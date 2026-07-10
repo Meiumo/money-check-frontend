@@ -1,0 +1,200 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 48px 18px;
+  background: rgba(251, 249, 246, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.eyebrow {
+  font: 500 11px var(--f-sans);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.h1 {
+  margin: 0;
+  font-family: var(--f-serif);
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 1;
+  color: var(--text);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.segment {
+  display: flex;
+  gap: 2px;
+  padding: 4px;
+  background: var(--surface-muted);
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+.segBtn {
+  padding: 6px 13px;
+  border-radius: 9px;
+  font: 600 12.5px var(--f-sans);
+  color: var(--text-2);
+}
+
+.sync {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px 7px 11px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+}
+
+.syncDot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--r-pill);
+  background: var(--green);
+  animation: glowdot 2.4s ease-in-out infinite;
+  box-shadow: 0 0 6px rgba(107, 155, 124, 0.5);
+}
+
+.syncText {
+  font: 500 12px var(--f-sans);
+  color: var(--text-2);
+}
+
+.syncTime {
+  font: 500 12px var(--f-mono);
+  color: var(--text);
+}
+
+.bellWrap {
+  position: relative;
+}
+
+.bell {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  cursor: pointer;
+  color: var(--text-2);
+}
+
+.badge {
+  position: absolute;
+  top: 5px;
+  right: 6px;
+  min-width: 15px;
+  height: 15px;
+  padding: 0 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--amber);
+  color: #fff;
+  font: 700 9px var(--f-mono);
+  border-radius: var(--r-pill);
+  border: 1.5px solid var(--surface);
+}
+
+.notif {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  width: 320px;
+  background: linear-gradient(160deg, rgba(252, 250, 247, 0.93), rgba(248, 245, 240, 0.88));
+  backdrop-filter: blur(16px) saturate(160%);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 18px;
+  box-shadow: 0 16px 44px rgba(41, 37, 32, 0.16), inset 0 1px 1px rgba(255, 255, 255, 0.7);
+  overflow: hidden;
+  z-index: 200;
+  transform-origin: top right;
+}
+
+.notifHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 18px 12px;
+}
+
+.notifTitle {
+  font-family: var(--f-serif);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--text);
+}
+
+.notifClear {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font: 600 12px var(--f-sans);
+  color: var(--amber-dark);
+}
+
+.notifItem {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 18px;
+  border: none;
+  border-top: 1px solid var(--line);
+  background: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+.notifIcon {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notifBody {
+  flex: 1;
+}
+
+.notifName {
+  display: block;
+  font: 500 13px var(--f-sans);
+  color: var(--text);
+}
+
+.notifMeta {
+  display: block;
+  font: 400 11px var(--f-mono);
+  color: var(--text-3);
+  margin-top: 2px;
+}

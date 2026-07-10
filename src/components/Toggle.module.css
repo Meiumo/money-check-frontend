@@ -1,0 +1,31 @@
+.track {
+  width: 42px;
+  height: 24px;
+  background: var(--line-strong);
+  border-radius: var(--r-pill);
+  position: relative;
+  flex: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: inline-block;
+}
+
+.track.on {
+  background: var(--green);
+}
+
+.knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border-radius: var(--r-pill);
+  transition: left 0.2s;
+  box-shadow: 0 1px 2px rgba(41, 37, 32, 0.2);
+}
+
+.track.on .knob {
+  left: 20px;
+}

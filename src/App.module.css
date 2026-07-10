@@ -1,0 +1,16 @@
+.main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 40px 48px 140px;
+}
+
+/*
+ * The sliding screen wrapper. Full width so an incoming and outgoing screen (which
+ * briefly coexist under AnimatePresence mode=popLayout) occupy the same box and
+ * neither recomputes width mid-transition. will-change hints the compositor to
+ * animate transform on its own layer, killing sub-pixel horizontal jitter.
+ */
+.screen {
+  width: 100%;
+  will-change: transform;
+}
